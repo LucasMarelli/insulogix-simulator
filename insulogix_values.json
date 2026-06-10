@@ -1,0 +1,83 @@
+{
+  "_info": "Insulogix G2 — valores de simulación. El script recarga este archivo cada 5 segundos.",
+  "_simulados": "Los campos con {min, max} generan un valor aleatorio en cada ciclo de recarga.",
+
+  "timeseries": {
+    "_comment_C2H2": "Acetileno en ppm — simulado entre min y max",
+    "C2H2": { "min": 0.5, "max": 4.0 },
+    "RoC_C2H2_hora": 0.05,
+    "RoC_C2H2_dia": 0.2,
+
+    "_comment_H2": "Hidrógeno en ppm — simulado entre min y max",
+    "H2": { "min": 15.0, "max": 45.0 },
+    "RoC_H2_hora": 0.3,
+    "RoC_H2_dia": 1.2,
+
+    "_comment_HR": "Humedad Relativa en % — simulada entre min y max",
+    "Humedad_Relativa": { "min": 25.0, "max": 55.0 },
+    "RoC_HR_hora": 0.4,
+    "RoC_HR_dia": 1.8,
+
+    "_comment_Hppm": "Humedad en ppm — simulada entre min y max",
+    "Humedad_ppm": { "min": 6.0, "max": 18.0 },
+    "RoC_Humedad_ppm_hora": 0.1,
+    "RoC_Humedad_ppm_dia": 0.4,
+
+    "_comment_temp": "Temperaturas fijas — cambiar manualmente si se necesita",
+    "Temperatura_Celda_Gas": 24.5,
+    "Temperatura_Aceite": 47.0
+  },
+
+  "attributes": {
+    "_comment": "Parámetros de configuración del equipo — valores estáticos",
+
+    "Ganancia_C2H2": 1.0,
+    "Desviacion_C2H2": 0.0,
+
+    "Ganancia_H2": 1.0,
+    "Desviacion_H2": 0.0,
+
+    "Ganancia_HR": 1.0,
+    "Desviacion_HR": 0.0,
+
+    "Alerta_C2H2": 3.0,
+    "Alarma_C2H2": 5.0,
+    "RoC_Alarma_C2H2_hora": 1.0,
+    "RoC_Alarma_C2H2_dia": 5.0,
+    "Retardo_Alarma_C2H2": 60.0,
+
+    "Alerta_H2": 30.0,
+    "Alarma_H2": 50.0,
+    "RoC_Alarma_H2_hora": 5.0,
+    "RoC_Alarma_H2_dia": 20.0,
+    "Retardo_Alarma_H2": 60.0,
+
+    "Alerta_HR": 50.0,
+    "Alarma_HR": 70.0,
+    "Retardo_Alarma_Humedad": 60.0,
+
+    "Alerta_Humedad_ppm": 15.0,
+    "Alarma_Humedad_ppm": 20.0
+  },
+
+  "discrete_inputs": {
+    "_comment": "Bits de alarma — true/false de forma manual",
+
+    "Alerta_Sistema":     false,
+    "Alarma_Sistema":     false,
+
+    "Alerta_C2H2":        false,
+    "Alarma_C2H2":        false,
+    "Alarma_RoC_C2H2":    false,
+
+    "Alerta_H2":          false,
+    "Alarma_H2":          false,
+    "Alarma_RoC_H2":      false,
+
+    "Alerta_HR":          false,
+    "Alarma_HR":          false,
+
+    "Alerta_Humedad_ppm": false,
+    "Alarma_Humedad_ppm": false
+  }
+}
